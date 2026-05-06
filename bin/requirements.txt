@@ -1,0 +1,9 @@
+black
+click
+pylint
+fastapi
+uvicorn
+torch
+torchvision
+Pillow
+python-multipart
